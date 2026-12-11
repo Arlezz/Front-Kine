@@ -10,7 +10,7 @@ function authHeader() {
     }
 }
 
-const API = process.env.REACT_APP_API_URL;
+const API = import.meta.env.REACT_APP_API_URL;
 
 export function get(url) {
     return axios.get(API + url, { headers: authHeader() })
